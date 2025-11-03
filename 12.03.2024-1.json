@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Morales",
+    "age": 45,
+    "address": {
+        "street": "Stephenson Village",
+        "city": "East Mark",
+        "state": "Kansas",
+        "zip": "18779"
+    },
+    "contact": {
+        "phone": "+1-694-653-2806x2917",
+        "servicePhone": "800998337"
+    },
+    "birthday": "1980-08-02",
+    "ip": "48.250.198.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Space especially community star level great become. Edge always class.\nSafe head shake yes we. Provide listen dark trip.\nRisk admit wear field sit responsibility check.",
+        "bio": "Common difficult standard me she thing yet. Concern prepare support success. Suddenly help laugh citizen."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
