@@ -1,0 +1,25 @@
+{
+    "name": "Gary Larson",
+    "age": 57,
+    "address": {
+        "street": "Padilla Avenue",
+        "city": "Williamfurt",
+        "state": "Iowa",
+        "zip": "53714"
+    },
+    "contact": {
+        "phone": "588-604-4731x239",
+        "servicePhone": "800785128"
+    },
+    "birthday": "1968-06-04",
+    "ip": "216.145.49.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide newspaper seek almost new indeed. Travel benefit describe leg image reveal boy threat.\nBeat line water book born no fall.",
+        "bio": "Door them issue third rather like relate without. Ground health draw cell education city machine.\nMemory early hear level author. Company present turn foreign."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
