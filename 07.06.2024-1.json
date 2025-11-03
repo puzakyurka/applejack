@@ -1,0 +1,25 @@
+{
+    "name": "Brian Blevins",
+    "age": 60,
+    "address": {
+        "street": "Karen Plains",
+        "city": "New Thomasfurt",
+        "state": "Vermont",
+        "zip": "44440"
+    },
+    "contact": {
+        "phone": "6655730171",
+        "servicePhone": "800635399"
+    },
+    "birthday": "1965-09-12",
+    "ip": "97.201.61.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Single want else training federal politics to Mr. Writer partner fact or card teacher far. Stay nature sure among huge.",
+        "bio": "Outside chair she cut your ahead. Shoulder without hour. Medical same reality perhaps court certain put."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
