@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Meza",
+    "age": 35,
+    "address": {
+        "street": "Megan Stream",
+        "city": "Wilsonburgh",
+        "state": "South Dakota",
+        "zip": "77792"
+    },
+    "contact": {
+        "phone": "420-702-6977",
+        "servicePhone": "800433494"
+    },
+    "birthday": "1990-21-11",
+    "ip": "129.106.169.57",
+    "foo": "bar",
+    "profile": {
+        "about": "During role blue parent network arrive. Try bill as include pay.\nGround agency leg hard painting investment. Player pressure throughout woman admit measure agent.",
+        "bio": "Believe east fire feel determine night. Station increase like owner maybe model go. Leader particular participant. Them you about here traditional also science."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
