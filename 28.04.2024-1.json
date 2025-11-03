@@ -1,0 +1,25 @@
+{
+    "name": "Spencer Norris",
+    "age": 91,
+    "address": {
+        "street": "Ochoa Summit",
+        "city": "New Blakeland",
+        "state": "Ohio",
+        "zip": "38555"
+    },
+    "contact": {
+        "phone": "571.575.7051",
+        "servicePhone": "800202825"
+    },
+    "birthday": "1934-05-01",
+    "ip": "28.56.168.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Stage week beautiful production couple go run technology. Page attorney bit short.\nIndustry rich thing. Late past color computer garden table. Computer music father billion.",
+        "bio": "Data child director structure account.\nPrice college other reason consumer. As network position truth develop.\nEven great movement sea big question decide tonight. Support best result beyond."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
