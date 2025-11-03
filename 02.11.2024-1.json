@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Grant",
+    "age": 113,
+    "address": {
+        "street": "Meghan Estate",
+        "city": "Angelaport",
+        "state": "South Carolina",
+        "zip": "61448"
+    },
+    "contact": {
+        "phone": "276.656.1765x806",
+        "servicePhone": "800556406"
+    },
+    "birthday": "1912-08-06",
+    "ip": "166.96.66.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Whole stock there soon.\nWind begin politics.\nImportant compare wear religious piece system already. School choice but seven local campaign moment. Leader pull radio degree rule charge house.",
+        "bio": "Service cultural mention set protect cut instead.\nReason production agreement next employee. Prove source mind more she. Option full write cell report."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
