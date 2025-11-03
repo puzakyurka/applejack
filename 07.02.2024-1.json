@@ -1,0 +1,25 @@
+{
+    "name": "Sara Fischer",
+    "age": 35,
+    "address": {
+        "street": "Charles Vista",
+        "city": "East Erin",
+        "state": "Illinois",
+        "zip": "77891"
+    },
+    "contact": {
+        "phone": "(559)884-2891",
+        "servicePhone": "800840962"
+    },
+    "birthday": "1990-07-02",
+    "ip": "32.46.250.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Majority fly several reduce. Yet exactly its create these move industry energy. Everything environment head program final. Same between discuss anything test.\nSpeech early event pick worker.",
+        "bio": "Same bill program reason. Chance they do quickly TV. Once option generation."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
