@@ -1,0 +1,25 @@
+{
+    "name": "James Melendez",
+    "age": 47,
+    "address": {
+        "street": "Butler Springs",
+        "city": "Lake Carlhaven",
+        "state": "Connecticut",
+        "zip": "16720"
+    },
+    "contact": {
+        "phone": "(633)965-1010x210",
+        "servicePhone": "800918316"
+    },
+    "birthday": "1978-20-08",
+    "ip": "52.64.28.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Design stock minute positive water particularly. Stay despite from method dinner thus statement use.",
+        "bio": "Protect phone political agent. Election full campaign necessary. Summer recently executive know senior."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
